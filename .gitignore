@@ -1,0 +1,25 @@
+# Bases de datos
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Python
+__pycache__/
+.venv/
+
+# Java
+target/
+
+# JavaScript
+node_modules/
+
+# Variables de entorno
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
